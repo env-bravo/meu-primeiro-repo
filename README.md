@@ -1,0 +1,2 @@
+# meu-primeiro-repo
+CICD, PIPELINES E TESTES AUTOMATIZADOS
